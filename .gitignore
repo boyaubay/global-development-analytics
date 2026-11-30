@@ -1,0 +1,18 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+secrets.txt
+data/raw/*
+!data/raw/.gitkeep
+outputs/
+*.sqlite
+.DS_Store
+Thumbs.db
+# Personal study guides
+docs/GITHUB_STEPS_RU.md
+docs/DEFENSE_GUIDE_RU.md
+docs/REQUIREMENTS_CHECK_RU.md

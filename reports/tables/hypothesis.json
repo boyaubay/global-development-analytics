@@ -1,0 +1,12 @@
+{
+  "year":2007.0,
+  "n_high":71.0,
+  "n_low":71.0,
+  "mean_difference_years":16.6553239437,
+  "ci_low":13.7788915724,
+  "ci_high":19.5317563149,
+  "welch_p":1.172537784e-20,
+  "mannwhitney_p":9.44899419e-19,
+  "spearman_rho":0.8565899189,
+  "spearman_p":4.622974536e-42
+}

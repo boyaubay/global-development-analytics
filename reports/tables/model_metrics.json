@@ -1,0 +1,9 @@
+{
+  "train_target_through":2002.0,
+  "test_target_year":2007.0,
+  "n_train":1420.0,
+  "n_test":142.0,
+  "r2":0.9889680688,
+  "mae":0.9148241104,
+  "baseline_mae":1.4850774648
+}

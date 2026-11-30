@@ -1,0 +1,8 @@
+feature,coefficient
+numeric__life_expectancy,12.149958206985964
+numeric__log_gdp,0.20830726364369048
+numeric__year,-0.3920476421000525
+region__continent_Americas,0.826745061310668
+region__continent_Asia,1.1249449909380973
+region__continent_Europe,0.3156719440208256
+region__continent_Oceania,0.1421221382014719
